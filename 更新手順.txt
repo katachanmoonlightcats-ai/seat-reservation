@@ -1,0 +1,9 @@
+﻿座席予約システム v3.1 デザイン更新差分
+
+GitHub Desktopで seat-reservation を開く → Repository > Show in Explorer。
+ZIP内の docs フォルダをリポジトリ直下にコピーして、index.html と admin.html を上書きしてください。
+既存の config.js / public.js / admin.js は削除せず維持してください。
+Commit to main → Push origin。GitHub Pagesの公開後に Ctrl+F5。
+Workers / D1 / 管理者パスワードの再設定不要。
+公式ロゴは既存のゲーム素材を再利用し、空白の余白のみトリミングしています。
+検証: HTMLのID、フォーム、スクリプト参照、40席のSVGが変更されていないことを確認。ブラウザ実行は環境制限で未検証。
